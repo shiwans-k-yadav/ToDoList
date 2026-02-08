@@ -1,0 +1,143 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Body Styling */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e1e2f, #2b2b45);
+}
+
+/* Main Container */
+form {
+    background: #2C2C2C;
+    width: 400px;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+form:hover {
+    transform: translateY(-5px);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Input + Button Wrapper */
+form div {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+}
+
+/* Input Field */
+input {
+    flex: 1;
+    padding: 0.8rem;
+    border-radius: 12px;
+    border: 2px solid #e0e0e0;
+    outline: none;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #6c63ff;
+    box-shadow: 0 0 8px rgba(108, 99, 255, 0.3);
+}
+
+/* Add Button */
+.btn {
+    padding: 0.8rem 1rem;
+    border-radius: 12px;
+    border: none;
+    background: #6c63ff;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #5848e5;
+    transform: scale(1.05);
+}
+
+.todo_lists_elem {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+/* Each Todo Item */
+.main_todo_div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(79, 79, 79);
+    padding: 0.8rem 1rem;
+    margin-bottom: 0.8rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.main_todo_div:hover {
+    transform: translateX(5px);
+}
+
+/* List Item */
+li {
+    list-style: none;
+    color: #fff;
+    font-size: 0.95rem;
+}
+
+/* Delete Button */
+.deleteBtn {
+    padding: 0.5rem 0.8rem;
+    border-radius: 8px;
+    border: none;
+    background: #ff4d6d;
+    color: white;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.deleteBtn:hover {
+    background: #e63950;
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 450px) {
+    form {
+        width: 90%;
+        padding: 1.5rem;
+    }
+
+    form div {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
